@@ -2,7 +2,7 @@
 
 Machine-readable coverage directory synchronized from the live **DaVinci Deluxe Cloud Edition (v1.0.45)** engines:
 - **Cars & Light Vans:** **5,202+ ECUs across 82 brands** (`data/cars_supported_ecus.json`)
-- **Trucks, Agriculture & Heavy-Duty:** **452+ ECUs across 105 brands** (`data/trucks_supported_ecus.json`)
+- **Trucks, Agriculture & Heavy-Duty:** **452+ ECUs across 82 brands** (`data/trucks_supported_ecus.json`)
 - **Boats, Outboards, Inboards & PWC:** **30+ Marine Propulsion Brands** (`data/marine_supported_brands.json` · [davincideluxe.fr/boats](https://www.davincideluxe.fr/boats))
 
 | Vehicle Brand | Supported ECU Models |
@@ -10,11 +10,11 @@ Machine-readable coverage directory synchronized from the live **DaVinci Deluxe 
 | ABARTH | 49 |
 | ALFA ROMEO | 82 |
 | ALPINA | 2 |
-| ALPINE | 61 |
+| ALPINE | 62 |
 | ASTON MARTIN | 4 |
 | AUDI | 294 |
 | BENTLEY | 282 |
-| BMW | 163 |
+| BMW | 160 |
 | BORGWARD | 1 |
 | BRILLIANCE | 1 |
 | CADILLAC | 4 |
@@ -25,11 +25,11 @@ Machine-readable coverage directory synchronized from the live **DaVinci Deluxe 
 | CHUANQI | 1 |
 | CITROËN | 112 |
 | CUPRA | 282 |
-| DACIA | 66 |
+| DACIA | 67 |
 | DFSK | 1 |
 | DODGE | 1 |
 | DONKERVOORT | 1 |
-| DS | 80 |
+| DS | 81 |
 | FERRARI | 12 |
 | FIAT | 112 |
 | FOLRD TOURNEO | 1 |
@@ -41,7 +41,7 @@ Machine-readable coverage directory synchronized from the live **DaVinci Deluxe 
 | HOLDEN | 3 |
 | HONDA | 15 |
 | HYUNDAI | 54 |
-| INFINITI | 63 |
+| INFINITI | 64 |
 | ISUZU | 9 |
 | JAC | 6 |
 | JAGUAR | 38 |
@@ -64,19 +64,19 @@ Machine-readable coverage directory synchronized from the live **DaVinci Deluxe 
 | MCLAREN | 3 |
 | MERCEDES-BENZ | 148 |
 | MG | 6 |
-| MINI | 141 |
+| MINI | 139 |
 | MITSUBISHI | 23 |
-| NISSAN | 74 |
+| NISSAN | 75 |
 | OPEL | 127 |
 | PEUGEOT | 122 |
 | PORSCHE | 299 |
-| RENAULT | 81 |
+| RENAULT | 82 |
 | ROEWE | 1 |
 | ROVER | 6 |
 | SAAB | 12 |
 | SAIC | 2 |
 | SEAT | 290 |
-| SKODA | 293 |
+| SKODA | 292 |
 | SMART | 158 |
 | SSANGYONG | 6 |
 | SUBARU | 10 |
