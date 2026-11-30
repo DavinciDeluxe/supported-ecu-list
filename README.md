@@ -1,7 +1,7 @@
 # DaVinci Deluxe Cloud Edition — Live Supported ECU List (Cars · Trucks · Boats)
 
 Machine-readable coverage directory synchronized from the live **DaVinci Deluxe Cloud Edition (v1.0.45)** engines:
-- **Cars & Light Vans:** **5,202+ ECUs across 82 brands** (`data/cars_supported_ecus.json`)
+- **Cars & Light Vans:** **5,278+ ECUs across 83 brands** (`data/cars_supported_ecus.json`)
 - **Trucks, Agriculture & Heavy-Duty:** **452+ ECUs across 82 brands** (`data/trucks_supported_ecus.json`)
 - **Boats, Outboards, Inboards & PWC:** **30+ Marine Propulsion Brands** (`data/marine_supported_brands.json` · [davincideluxe.fr/boats](https://www.davincideluxe.fr/boats))
 
@@ -10,46 +10,50 @@ Machine-readable coverage directory synchronized from the live **DaVinci Deluxe 
 | ABARTH | 49 |
 | ALFA ROMEO | 82 |
 | ALPINA | 2 |
-| ALPINE | 62 |
+| ALPINE | 64 |
 | ASTON MARTIN | 4 |
-| AUDI | 294 |
-| BENTLEY | 282 |
+| AUDI | 295 |
+| BENTLEY | 284 |
 | BMW | 160 |
 | BORGWARD | 1 |
 | BRILLIANCE | 1 |
 | CADILLAC | 4 |
 | CHANGAN | 2 |
 | CHERY | 2 |
-| CHEVROLET | 120 |
+| CHEVROLET | 121 |
 | CHRYSLER | 75 |
 | CHUANQI | 1 |
 | CITROËN | 112 |
-| CUPRA | 282 |
-| DACIA | 67 |
+| CUPRA | 284 |
+| DACIA | 69 |
 | DFSK | 1 |
 | DODGE | 1 |
 | DONKERVOORT | 1 |
 | DS | 81 |
 | FERRARI | 12 |
 | FIAT | 112 |
-| FOLRD TOURNEO | 1 |
 | FORD | 99 |
+| FOTON | 1 |
 | GEELY | 2 |
+| GENESIS | 35 |
 | GMC | 2 |
 | GREAT WALL | 5 |
-| HAVAL | 1 |
+| GWM | 5 |
+| HAVAL | 6 |
 | HOLDEN | 3 |
 | HONDA | 15 |
+| HUANGHAI | 1 |
 | HYUNDAI | 54 |
-| INFINITI | 64 |
+| INFINITI | 66 |
 | ISUZU | 9 |
 | JAC | 6 |
 | JAGUAR | 38 |
-| JAGUAR XJ | 1 |
 | JEEP | 77 |
 | JMC | 2 |
+| KGM | 6 |
 | KIA | 49 |
-| LAMBORGHINI | 284 |
+| LADA | 1 |
+| LAMBORGHINI | 286 |
 | LANCIA | 75 |
 | LAND ROVER | 43 |
 | LDV | 3 |
@@ -58,7 +62,7 @@ Machine-readable coverage directory synchronized from the live **DaVinci Deluxe 
 | LOTUS | 2 |
 | MAHINDRA | 5 |
 | MASERATI | 6 |
-| MAXUS | 2 |
+| MAXUS | 3 |
 | MAYBACH | 148 |
 | MAZDA | 23 |
 | MCLAREN | 3 |
@@ -66,26 +70,26 @@ Machine-readable coverage directory synchronized from the live **DaVinci Deluxe 
 | MG | 6 |
 | MINI | 139 |
 | MITSUBISHI | 23 |
-| NISSAN | 75 |
+| NISSAN | 76 |
 | OPEL | 127 |
 | PEUGEOT | 122 |
-| PORSCHE | 299 |
-| RENAULT | 82 |
+| PORSCHE | 301 |
+| RENAULT | 83 |
 | ROEWE | 1 |
 | ROVER | 6 |
 | SAAB | 12 |
 | SAIC | 2 |
-| SEAT | 290 |
-| SKODA | 292 |
+| SEAT | 292 |
+| SKODA | 294 |
 | SMART | 158 |
 | SSANGYONG | 6 |
 | SUBARU | 10 |
 | SUZUKI | 32 |
 | TATA | 3 |
 | TOYOTA | 37 |
-| VAUXHALL | 110 |
-| VOLKSWAGEN | 321 |
-| VOLVO | 47 |
+| VAUXHALL | 111 |
+| VOLKSWAGEN | 322 |
+| VOLVO | 46 |
 
 
 ---
