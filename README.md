@@ -1,9 +1,9 @@
 # DaVinci Deluxe Cloud Edition — Live Supported ECU List (Cars · Trucks · Boats)
 
-Machine-readable coverage directory synchronized from the live **DaVinci Deluxe Cloud Edition (v1.0.45)** engines:
-- **Cars & Light Vans:** **5,278+ ECUs across 83 brands** (`data/cars_supported_ecus.json`)
-- **Trucks, Agriculture & Heavy-Duty:** **452+ ECUs across 82 brands** (`data/trucks_supported_ecus.json`)
-- **Boats, Outboards, Inboards & PWC:** **30+ Marine Propulsion Brands** (`data/marine_supported_brands.json` · [davincideluxe.fr/boats](https://www.davincideluxe.fr/boats))
+Machine-readable coverage directory synchronized from the live **DaVinci Deluxe Cloud Edition (v1.0.46)** engines:
+- **Cars & Light Vans:** **5,626+ ECUs across 83 brands** (`data/cars_supported_ecus.json`)
+- **Trucks, Agriculture & Heavy-Duty:** **452+ ECUs across 106 brands** (`data/trucks_supported_ecus.json`)
+- **Boats, Outboards, Inboards & PWC:** **32 Marine Propulsion Brands (247+ ECUs)** (`data/marine_supported_brands.json` · [davincideluxe.fr/boats](https://www.davincideluxe.fr/boats))
 
 | Vehicle Brand | Supported ECU Models |
 | :--- | :---: |
